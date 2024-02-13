@@ -7,7 +7,7 @@
 5. 💌 [Loading the data]()
 6. 📍 [Editing the navigation buttons]()
 7. ✏️ [Warranted data transformation]()
-8. 🎧 [Custom audio player (Weekly Nerd method)]()
+8. 🎧 [Custom audio player (Weekly Nerd)]()
 9. 🪐 [Styling the level-category]()
 10. 🛩️ [Incorporating an external API]()
 11. 🧹 [Cleaning up!]()
