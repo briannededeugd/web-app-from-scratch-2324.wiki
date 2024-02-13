@@ -1,6 +1,6 @@
 ## [Home](https://github.com/briannededeugd/web-app-from-scratch-2324/wiki)
 ## Process
-1. 🧠 [The idea generation](http://localhost:5500/docs/)
+1. 🧠 [The idea generation](https://github.com/briannededeugd/web-app-from-scratch-2324/wiki/The-idea-generation)
 2. 🦾 [Setup: HTML and basic CSS]()
 3. ⛰️ [Setting the scene with the background]()
 4. 👩🏽‍🦱 [Brianne, pixelated]()
