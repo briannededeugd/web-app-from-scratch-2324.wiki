@@ -4,4 +4,4 @@ Next, I wanted to have my own head as the avatar, or rather a pixelated avatar o
 
 However, I quickly noticed that a static image seemed a bit boring and wanted to add a small motion. I considered adding a wink, making her blink, or having hearts float around her face, but eventually decided on a simple gif: she smiles, stops smiling, and then puckers her lips, on a loop! Which you can see in the [live version of the site](https://briannededeugd.github.io/web-app-from-scratch-2324/).
 
-[Step three: ]()
+[Step four: Loading the data](https://github.com/briannededeugd/web-app-from-scratch-2324/wiki/Loading-the-data)
