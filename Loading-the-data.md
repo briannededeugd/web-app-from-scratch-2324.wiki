@@ -135,4 +135,4 @@ function updateInformation(elementKey, currentDegree) {
 }
 ```
 
-[Step four: ]()
+[Step five: Editing the navigation buttons](https://github.com/briannededeugd/web-app-from-scratch-2324/wiki/Editing-the-navigation-buttons)
