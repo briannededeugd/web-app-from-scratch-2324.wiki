@@ -5,7 +5,7 @@
 3. 👩🏽‍🦱 [Brianne, pixelated](https://github.com/briannededeugd/web-app-from-scratch-2324/wiki/Brianne,-pixelated)
 4. 💌 [Loading the data](https://github.com/briannededeugd/web-app-from-scratch-2324/wiki/Loading-the-data)
 5. 📍 [Editing the navigation buttons](https://github.com/briannededeugd/web-app-from-scratch-2324/wiki/Editing-the-navigation-buttons)
-6. ✏️ [Warranted data transformation]()
+6. ✏️ [Warranted data transformation](https://github.com/briannededeugd/web-app-from-scratch-2324/wiki/Warranted-data-transformation)
 7. 🎧 [Custom audio player (Weekly Nerd)]()
 8. 🪐 [Styling the level-category]()
 9. 🛩️ [Incorporating an external API]()
