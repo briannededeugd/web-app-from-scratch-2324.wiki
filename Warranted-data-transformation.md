@@ -34,4 +34,4 @@ if (Array.isArray(category)) {
 		}
 ```
 
-[Step seven:]()
+[Step seven: Custom audio player (Weekly Nerd)](https://github.com/briannededeugd/web-app-from-scratch-2324/wiki/Custom-audio-player-(Weekly-Nerd))
