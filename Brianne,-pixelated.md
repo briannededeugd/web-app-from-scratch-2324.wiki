@@ -1,0 +1,7 @@
+Next, I wanted to have my own head as the avatar, or rather a pixelated avatar of myself. I was a bit hesitant to fully draw my own avatar, also because of how much effort it would take, but luckily I know of a website where you can easily create your own avatar: picrew. All it took was finding a 'pixel avatar maker'. Unfortunately, most avatar makers were only including straight hair and light skin, so I've had to settle for an avatar maker that offered braids and brown skin but no face customization. Regardless, I think she's cute! I made my avatar with [this picrew](https://picrew.to/6ed/image_maker/pixbabe_x0) and saved it as a png, so that the 3D-elements circling it would feel more natural:
+
+<img width="371" alt="staticavatar" src="https://github.com/briannededeugd/web-app-from-scratch-2324/assets/92082302/4c7d10c4-c68a-4606-bf0a-7bd4b19a2687">
+
+However, I quickly noticed that a static image seemed a bit boring and wanted to add a small motion. I considered adding a wink, making her blink, or having hearts float around her face, but eventually decided on a simple gif: she smiles, stops smiling, and then puckers her lips, on a loop! Which you can see in the [live version of the site](https://briannededeugd.github.io/web-app-from-scratch-2324/).
+
+[Step three: ]()
