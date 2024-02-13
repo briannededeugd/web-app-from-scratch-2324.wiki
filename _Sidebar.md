@@ -1,7 +1,7 @@
 ## [Home](https://github.com/briannededeugd/web-app-from-scratch-2324/wiki)
 ## Process
 1. 🦾 [Setup: HTML and basic CSS](https://github.com/briannededeugd/web-app-from-scratch-2324/wiki/Setup:-HTML-and-basic-CSS)
-2. ⛰️ [Setting the scene with the background]()
+2. ⛰️ [Setting the scene with the background](https://github.com/briannededeugd/web-app-from-scratch-2324/wiki/Setting-the-scene-with-the-background)
 3. 👩🏽‍🦱 [Brianne, pixelated]()
 4. 💌 [Loading the data]()
 5. 📍 [Editing the navigation buttons]()
