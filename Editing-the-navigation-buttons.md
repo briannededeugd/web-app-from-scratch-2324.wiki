@@ -6,4 +6,4 @@ And after, they looked like this: <br />
 
 Much better!
 
-[Step five: ]()
+[Step six: Warranted data transformation](https://github.com/briannededeugd/web-app-from-scratch-2324/wiki/Warranted-data-transformation)
