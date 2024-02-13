@@ -118,6 +118,127 @@ input[type="range"]::-webkit-slider-runnable-track {
 
 I also used another thing Kilian spoke about: container queries! I've used it to make sure the range always takes up a certain amount of space of the container, which changes based on the screen size.
 
-There was just one issue I ran into; 
+There was just one issue I ran into; the thumb didn't change in Firefox. It took me a while to find out that Firefox had its own pseudoelements: `::-moz-range-thumb` and `::-moz-range-track`. Once I added those, the player was fully customized!
+
+```css
+input[type="range"]::-moz-range-thumb {
+    position: relative;
+    box-sizing: content-box;
+    border: none;
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    background: url("../img/sliderthumb.png");
+    background-size: cover;
+    cursor: pointer;
+    margin: -7px 0 0 0;
+}
+
+/* Track: Mozilla Firefox */
+input[type="range"]::-moz-range-track {
+  height: 5px;
+  background: url("../img/slider.jpeg");
+  border-radius: 16px;
+}
+```
+
+Here's what the player now looked like:
+
+<img width="300" alt="Screenshot 2024-02-13 at 16 50 34" src="https://github.com/briannededeugd/web-app-from-scratch-2324/assets/92082302/58dd33a0-93f2-4fcd-a32f-267f27c790ae">
+
+After getting the styling in order, I still needed to add the actual player functionality. In the past, I have made some music players before, but I usually did that by having a single track (usually in a div) and a thumb (a circle div) where the thumb translated to the right while the song played. It worked in the sense that it gave the user feedback about the song's progression, but it wasn't interactive.
+
+Since I now discovered another way, I figured that I could tweak the experience I already had and make it work with a slider as well, just to give my user that additional control. Here's the code for the slider audio progression bar:
+
+```js
+let playsong = false;
+const song = new Audio("./data/audios/seasons.mp3");
+const durationContainer = document.querySelector("#duration");
+const songButton = document.querySelector("#play-icon img");
+
+song.addEventListener("loadedmetadata", () => {
+	displayDuration();
+});
+
+const calculateTime = (secs) => {
+	const minutes = Math.floor(secs / 60);
+	const seconds = Math.floor(secs % 60);
+	const returnedSeconds = seconds < 10 ? `0${seconds}` : `${seconds}`;
+	return `${minutes}:${returnedSeconds}`;
+};
+
+const displayDuration = () => {
+	durationContainer.textContent = calculateTime(song.duration);
+};
+
+if (song.readyState > 0) {
+	displayDuration();
+} else {
+	song.addEventListener("loadedmetadata", () => {
+		displayDuration();
+	});
+}
+
+// Seek slider (song progression)
+const seekSlider = document.getElementById("seek-slider");
+
+// when the slider changes, the song should change with it
+seekSlider.addEventListener("change", () => {
+	song.currentTime = seekSlider.value;
+});
+
+// the max of the slider is the max of the song
+const setSliderMax = () => {
+	seekSlider.max = Math.floor(song.duration);
+};
+
+// readyState is a built-in JS thing that checks whether an audio is loaded/ready to be played
+if (song.readyState > 0) {
+	displayDuration();
+	setSliderMax();
+} else {
+	// if not loaded yet, wait for it to be loaded
+	song.addEventListener("loadedmetadata", () => {
+		displayDuration();
+		setSliderMax();
+	});
+}
+
+const currentTimeContainer = document.getElementById("current-time");
+
+// when the user changes the slider input, the time changes
+seekSlider.addEventListener("input", () => {
+	currentTimeContainer.textContent = calculateTime(seekSlider.value);
+});
+
+// upon change, the currentTime changes as well
+seekSlider.addEventListener("change", () => {
+	song.currentTime = seekSlider.value;
+	if (song.currentTime === seekSlider.max) {
+		songButton.src = "url(./img/startoverbutton.png)";
+	}
+});
+
+// and its text also
+song.addEventListener("timeupdate", () => {
+	seekSlider.value = Math.floor(song.currentTime);
+	currentTimeContainer.textContent = calculateTime(seekSlider.value);
+});
+
+// Play the song
+function playSong() {
+	playsong = true;
+	song.play();
+	songButton.src = "./img/pausebutton.png";
+}
+
+function pauseSong() {
+	playsong = false;
+	song.pause();
+	songButton.src = "./img/playbutton.png";
+}
+```
+
+Now, the slider's value is tied to the song's progression, and changing one has an affect on the other!
 
 [Step eight: Styling the level-category](https://github.com/briannededeugd/web-app-from-scratch-2324/wiki/Styling-the-level-category)
