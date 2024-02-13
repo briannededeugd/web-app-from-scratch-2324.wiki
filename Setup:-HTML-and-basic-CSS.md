@@ -81,3 +81,5 @@ Next, I applied the necessary CSS. Because I wanted my elements/categories to 'r
 It did seem a little strange that I had to keep adding `.avatar > div:nth-of-type(xx) {}` to apply the same styling multiple times, instead of defining the style once at `.avatar > div`, but unfortunately doing so didn't work. But the good news: the 3D-placing worked!<br />
 
 <img width="371" alt="3dworking" src="https://github.com/briannededeugd/web-app-from-scratch-2324/assets/92082302/b9a86b73-e924-43ee-af01-28732a13b323">
+
+[Step two: setting the scene with the background](https://github.com/briannededeugd/web-app-from-scratch-2324/wiki/Setting-the-scene-with-the-background)
