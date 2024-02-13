@@ -1,7 +1,14 @@
-# Homework
-
-*    [Hello](http://localhost:5500/docs/)
-
-## Others
- * hey
+## [Home]()
+## Process
+1. 🧠 [The idea generation](http://localhost:5500/docs/)
+2. 🦾 [Setup: HTML and basic CSS]()
+3. ⛰️ [Setting the scene with the background]()
+4. 👩🏽‍🦱 [Brianne, pixelated]()
+5. 💌 [Loading the data]()
+6. 📍 [Editing the navigation buttons]()
+7. ✏️ [Warranted data transformation]()
+8. 🎧 [Custom audio player (using Weekly Nerd methods)]()
+9. 🪐 [Styling the level-category]()
+10. 🛩️ [Incorporating an external API]()
+11. 🧹 [Cleaning up!]()
 
