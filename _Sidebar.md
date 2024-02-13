@@ -1,4 +1,4 @@
-## [Home]()
+## [Home](https://github.com/briannededeugd/web-app-from-scratch-2324/wiki)
 ## Process
 1. 🧠 [The idea generation](http://localhost:5500/docs/)
 2. 🦾 [Setup: HTML and basic CSS]()
@@ -7,7 +7,7 @@
 5. 💌 [Loading the data]()
 6. 📍 [Editing the navigation buttons]()
 7. ✏️ [Warranted data transformation]()
-8. 🎧 [Custom audio player (using Weekly Nerd methods)]()
+8. 🎧 [Custom audio player (Weekly Nerd method)]()
 9. 🪐 [Styling the level-category]()
 10. 🛩️ [Incorporating an external API]()
 11. 🧹 [Cleaning up!]()
