@@ -4,7 +4,7 @@ I'd already made some quick navigation buttons in the process, but when I spoke 
 <img width="300" alt="Screenshot 2024-02-13 at 13 23 17" src="https://github.com/briannededeugd/web-app-from-scratch-2324/assets/92082302/aed961ed-3b5c-4ca2-af4e-a9649a5624a5">
 
 <br/>
-I liked how obvious the buttons were, but they were a bit too vibrant in comparison with the rest, so I played around with their saturation for some time.
+I liked how obvious the buttons were, but they were a bit too vibrant in comparison with the rest, so I played around with their saturation for some time.<br/>
 
 <img width="300" alt="Screenshot 2024-02-13 at 13 39 12" src="https://github.com/briannededeugd/web-app-from-scratch-2324/assets/92082302/579ea3e5-9305-48c6-90d0-1b592eafe3b2">
 <img width="300" alt="Screenshot 2024-02-13 at 13 40 40" src="https://github.com/briannededeugd/web-app-from-scratch-2324/assets/92082302/15a7fcbc-7f79-4ee4-99b9-6d613ae802b7">
