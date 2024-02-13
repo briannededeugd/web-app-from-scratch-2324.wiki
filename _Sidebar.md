@@ -8,6 +8,6 @@
 6. ✏️ [Warranted data transformation](https://github.com/briannededeugd/web-app-from-scratch-2324/wiki/Warranted-data-transformation)
 7. 🎧 [Custom audio player (Weekly Nerd)](https://github.com/briannededeugd/web-app-from-scratch-2324/wiki/Custom-audio-player-(Weekly-Nerd))
 8. 🪐 [Styling the level-category](https://github.com/briannededeugd/web-app-from-scratch-2324/wiki/Styling-the-level-category)
-9. 🛩️ [Incorporating an external API]()
+9. 🛩️ [Incorporating an external API](https://github.com/briannededeugd/web-app-from-scratch-2324/wiki/Incorporating-an-external-API)
 10. 🧹 [Cleaning up!]()
 
