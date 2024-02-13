@@ -18,6 +18,7 @@ if (Array.isArray(category)) {
 ```
 
 The fix and its code: </br>
+
 <img width="300" alt="newnative" src="https://github.com/briannededeugd/web-app-from-scratch-2324/assets/92082302/3fda52ea-9bb4-4e0f-9984-0337f8ec02f6">
 
 ```js
