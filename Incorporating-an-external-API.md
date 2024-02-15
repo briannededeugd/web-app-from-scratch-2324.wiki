@@ -46,4 +46,4 @@ fetch(elementsURL)
 
 In this code, the ID's are special codes tied to their respective sound effects. So I first searched which sounds I wanted to use, and then looked for their ID and wrote the code! Additionally, I used `data.previews` as a way to still get the sound despite CORS-forbidden rules.
 
-[Step ten: Cleaning up!]()
+[Step ten: Cleaning up!](https://github.com/briannededeugd/web-app-from-scratch-2324/wiki/Cleaning-up!)
